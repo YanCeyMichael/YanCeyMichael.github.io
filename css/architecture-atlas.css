@@ -252,8 +252,7 @@ html.architecture-is-open #container {
   padding: 26px 18px 20px;
 }
 
-.architecture-rail-head p,
-.architecture-sync p {
+.architecture-rail-head p {
   margin: 0;
   color: var(--architecture-faint);
   font-size: 11px;
@@ -310,19 +309,6 @@ html.architecture-is-open #container {
 
 .architecture-nav button.is-active small {
   color: var(--architecture-muted);
-}
-
-.architecture-sync {
-  margin-top: auto;
-  padding-top: 24px;
-}
-
-.architecture-sync span {
-  display: block;
-  margin-top: 8px;
-  color: var(--architecture-muted);
-  font-size: 12px;
-  line-height: 1.65;
 }
 
 .architecture-sheet {
@@ -432,31 +418,6 @@ html.architecture-is-open #container {
 .architecture-facts span {
   color: var(--architecture-muted);
   font-size: 11px;
-}
-
-.architecture-reader-note {
-  display: grid;
-  grid-template-columns: minmax(180px, 0.55fr) minmax(280px, 1fr);
-  gap: 32px;
-  margin-top: 34px;
-  padding-top: 22px;
-  border-top: 1px solid var(--architecture-rule);
-}
-
-.architecture-reader-note h2 {
-  margin: 0;
-  color: var(--architecture-text);
-  font-family: var(--architecture-sans);
-  font-size: 16px;
-  font-weight: 600;
-}
-
-.architecture-reader-note p {
-  max-width: 65ch;
-  margin: 0;
-  color: var(--architecture-muted);
-  font-size: 13px;
-  line-height: 1.75;
 }
 
 .architecture-module-list {
@@ -723,10 +684,6 @@ html.architecture-is-open #container {
     display: none;
   }
 
-  .architecture-sync {
-    display: none;
-  }
-
   .architecture-sheet {
     flex: 1;
     border-right: 0;
@@ -763,15 +720,6 @@ html.architecture-is-open #container {
 
   .architecture-facts strong {
     font-size: 18px;
-  }
-
-  .architecture-reader-note {
-    display: block;
-    margin-top: 28px;
-  }
-
-  .architecture-reader-note p {
-    margin-top: 9px;
   }
 
   .architecture-module-summary {

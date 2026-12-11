@@ -31,7 +31,7 @@
 <link rel="stylesheet" href="/css/reading-layout.css?v=20261108-mobile-article-heading">
 
   <link rel="stylesheet" href="/css/site-drawer-v6.css?v=2.0.1">
-  <link rel="stylesheet" href="/css/architecture-atlas.css?v=1.0.0">
+  <link rel="stylesheet" href="/css/architecture-atlas.css?v=1.0.1">
   <style type="text/css">
   
     #container.show {
@@ -825,10 +825,6 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
             <small>入口与依赖</small>
           </button>
         </nav>
-        <div class="architecture-sync">
-          <p>自动同步</p>
-          <span>每次 Hexo 构建扫描模块清单，重新生成架构数据与 Archify 图。</span>
-        </div>
       </aside>
 
       <main class="architecture-sheet" aria-label="本站架构内容">
@@ -857,13 +853,6 @@ return o(i(t),arguments.length<2?void 0:u(arguments[1]))}})},function(t,n,r){var
             </div>
           </div>
 
-          <section class="architecture-reader-note" aria-labelledby="architecture-reader-note-title">
-            <h2 id="architecture-reader-note-title">这张图为什么会变</h2>
-            <p>
-              构建时从模块清单读取入口文件、依赖关系和说明，再用 Archify 校验拓扑并输出可交互 HTML。
-              自动发现但尚未声明的入口会进入“待归类模块”，不会静默丢失。
-            </p>
-          </section>
         </section>
 
         <section class="architecture-view" data-architecture-panel="modules">
