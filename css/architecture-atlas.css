@@ -347,15 +347,6 @@ html.architecture-is-open #container {
   letter-spacing: -0.03em;
 }
 
-.architecture-intro p {
-  max-width: 58ch;
-  margin: 0;
-  color: var(--architecture-muted);
-  font-family: var(--architecture-sans);
-  font-size: 14px;
-  line-height: 1.7;
-}
-
 .architecture-map-frame {
   display: block;
   width: 100%;
@@ -703,11 +694,6 @@ html.architecture-is-open #container {
 
   .architecture-intro h1 {
     font-size: 28px;
-  }
-
-  .architecture-intro p {
-    margin-top: 12px;
-    font-size: 14px;
   }
 
   .architecture-facts {
